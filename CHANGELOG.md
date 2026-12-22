@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.4.2 — Unreleased
+
+- Removed the routing nudge (`UserPromptSubmit`) and post-edit nudge (`PostToolUse`) hooks. The `SubagentStop` scope audit is unchanged.
+
 ## 0.4.1 — Unreleased
 
 - Updated the default Codex model for oracle and fixer to `gpt-6.2-sol`.
